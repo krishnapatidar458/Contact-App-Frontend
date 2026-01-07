@@ -1,0 +1,19 @@
+{
+  "contacts": [
+    {
+      "id": "c98b6dbc-927a-4af4-b222-f563adb70165",
+      "name": "krishna p",
+      "email": "jogyufh@mail.com"
+    },
+    {
+      "id": "f7e8afdb-1ddb-4457-bc17-34fb44b40e36",
+      "name": "shree",
+      "email": "shreep300@gmail.com"
+    },
+    {
+      "id": "b348e5f5-565d-445c-975b-5c9b181be435",
+      "name": "muskan",
+      "email": "muskan@123@gmail.com"
+    }
+  ]
+}
